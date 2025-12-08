@@ -160,7 +160,7 @@ All dates are **dynamic** (generated as "today" to appear fresh).
 
 ### 🌐 **Option 1: Live Demo (Recommended)**
 
-**URL:** [http://44.200.122.3](http://44.200.122.3)
+**URL:** [https://spiffy-raindrop-3a4f52.netlify.app/](https://spiffy-raindrop-3a4f52.netlify.app/)
 
 **Demo Credentials:**
 ```
